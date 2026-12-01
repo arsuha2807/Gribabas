@@ -1,0 +1,902 @@
+[
+  {
+    "russian_name": "Мухомор поганковидный",
+    "latin_name": "Amanita citrina",
+    "summary": "Мухомор поганковидный (Amanita citrina) — гриб рода Мухомор семейства Мухоморовые. По разным источникам либо условно съедобен, либо несъедобен из-за неприятного запаха, либо слабо ядовит. Легко спутать со смертельно ядовитыми видами. Шляпка 5–12 см в диаметре, серовато-жёлтая или с зеленоватым оттенком, покрыта хлопьями.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Amanita_sp._2010-10-31.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Лиственные и хвойные леса, песчаные почвы, открытые тёплые места",
+    "wiki": "https://ru.wikipedia.org/wiki/Amanita_citrina"
+  },
+  {
+    "russian_name": "Мухомор красный",
+    "latin_name": "Amanita muscaria",
+    "summary": "Мухомор красный (Amanita muscaria) — широко распространённый гриб, наиболее узнаваемый ядовитый гриб. Ядовит, обладает слабыми психоактивными свойствами. Шляпка ярко-красная с белыми пятнами, до 20 см в диаметре. Растёт в симбиозе с берёзой, сосной, елью.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Amanita_muscaria_3_vliegenzwammen_op_rij.jpg",
+    "edible": "Ядовитый",
+    "habitat": "Хвойные и лиственные леса, берёзовые рощи",
+    "wiki": "https://ru.wikipedia.org/wiki/Amanita_muscaria"
+  },
+  {
+    "russian_name": "Мухомор пантерный",
+    "latin_name": "Amanita pantherina",
+    "summary": "Мухомор пантерный (Amanita pantherina) — токсичный гриб, содержащий иботеновую кислоту и мусцимол. Шляпка коричневая, покрыта белыми бородавками. Встречается в Европе и западной Азии. Часто вызывает случайные отравления, но также используется ради психоактивных эффектов.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Amanita_pantherina_2013_G1.jpg",
+    "edible": "Ядовитый",
+    "habitat": "Лиственные и хвойные леса, особенно под буками и соснами",
+    "wiki": "https://ru.wikipedia.org/wiki/Amanita_pantherina"
+  },
+  {
+    "russian_name": "Мухомор серо-розовый",
+    "latin_name": "Amanita rubescens",
+    "summary": "Мухомор серо-розовый (Amanita rubescens) — съедобный гриб, требующий тщательной кулинарной обработки. Отличается розовеющей на срезе мякотью. Шляпка серовато-розовая или красно-коричневая, до 15 см в диаметре. Растёт с июля по октябрь.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Amanita_rubescens.JPG/250px-Amanita_rubescens.JPG",
+    "edible": "Съедобный",
+    "habitat": "Лиственные и хвойные леса",
+    "wiki": "https://ru.wikipedia.org/wiki/Amanita_rubescens"
+  },
+  {
+    "russian_name": "Дождевик грушевидный",
+    "latin_name": "Apioperdon pyriforme",
+    "summary": "Дождевик грушевидный (Apioperdon pyriforme) — съедобный гриб, растущий большими группами на гниющей древесине. Плодовое тело грушевидной формы, высотой 1.5–6 см, белое, затем желтеющее. Мякоть молодых грибов белая и упругая.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Lycoperdon_pyriforme_Sasata_scale.jpg/250px-Lycoperdon_pyriforme_Sasata_scale.jpg",
+    "edible": "Съедобный",
+    "habitat": "Гниющая древесина лиственных и хвойных пород, пни, валежник",
+    "wiki": "https://ru.wikipedia.org/wiki/Apioperdon_pyriforme"
+  },
+  {
+    "russian_name": "Опёнок северный",
+    "latin_name": "Armillaria borealis",
+    "summary": "Опёнок северный (Armillaria borealis) — съедобный гриб рода Опёнок, широко распространённый в Евразии. Растёт большими группами на древесине. Шляпка 2–8 см, оранжево-коричневая. От других опят отличается деталями строения и ареалом.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/P%C3%B5hja-k%C3%BClmaseen.JPG",
+    "edible": "Съедобный",
+    "habitat": "Леса, на древесине лиственных и хвойных пород",
+    "wiki": "https://ru.wikipedia.org/wiki/Armillaria_borealis"
+  },
+  {
+    "russian_name": "Клавикорона крыночковидная",
+    "latin_name": "Artomyces pyxidatus",
+    "summary": "Клавикорона крыночковидная (Artomyces pyxidatus) — коралловидный гриб с многократно разветвлёнными плодовыми телами, на концах с характерными крыночковидными разрастаниями. Растёт на гниющей древесине. Считается съедобным, но из-за жёсткой мякоти не ценится.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Artomyces_pyxidatus.jpg",
+    "edible": "Съедобный",
+    "habitat": "Гниющая древесина лиственных пород",
+    "wiki": "https://ru.wikipedia.org/wiki/Artomyces_pyxidatus"
+  },
+  {
+    "russian_name": "Бьеркандера опалённая",
+    "latin_name": "Bjerkandera adusta",
+    "summary": "Бьеркандера опалённая (Bjerkandera adusta) — распространённый гриб-трутовик, вызывающий белую гниль древесины. Плодовые тела однолетние, сидячие, серовато-жёлтые, с дымчатым гименофором. Несъедобен из-за жёсткой мякоти.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Bjerkandera.adusta.-.lindsey.jpg",
+    "edible": "Несъедобный",
+    "habitat": "На древесине лиственных пород, на пнях и валежнике",
+    "wiki": "https://ru.wikipedia.org/wiki/Bjerkandera_adusta"
+  },
+  {
+    "russian_name": "Белый гриб",
+    "latin_name": "Boletus edulis",
+    "summary": "Белый гриб (Boletus edulis) — наиболее ценный съедобный гриб, широко распространённый в лесах Евразии и Северной Америки. Шляпка коричневая разных оттенков, мякоть плотная, белая, не темнеет на срезе. Растёт в микоризе с хвойными и лиственными деревьями.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Boletus_edulis_IT.jpg",
+    "edible": "Съедобный",
+    "habitat": "Хвойные и лиственные леса, предпочитает песчаные почвы",
+    "wiki": "https://ru.wikipedia.org/wiki/Boletus_edulis"
+  },
+  {
+    "russian_name": "Боровик сетчатый",
+    "latin_name": "Boletus reticulatus",
+    "summary": "Боровик сетчатый (Boletus reticulatus) — съедобный гриб, близкий родственник белого гриба. Шляпка буроватая, матовая, часто с сетчатым рисунком. Встречается в лиственных лесах, особенно под дубами и буками. Ценится наравне с белым грибом.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Boletus.JPG",
+    "edible": "Съедобный",
+    "habitat": "Лиственные леса, особенно под дубами",
+    "wiki": "https://ru.wikipedia.org/wiki/Boletus_reticulatus"
+  },
+  {
+    "russian_name": "Калоцера клейкая",
+    "latin_name": "Calocera viscosa",
+    "summary": "Калоцера клейкая (Calocera viscosa) — ярко-жёлтый или оранжевый гриб с роговидными, ветвящимися плодовыми телами, напоминающими кораллы. Растёт на гниющей древесине хвойных деревьев. Несъедобен из-за жёсткой резинистой мякоти.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/2025-11-04_D500-1620_Achim-Lammerts_Calocera-viscosa.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Гниющая древесина хвойных пород, особенно сосны",
+    "wiki": "https://ru.wikipedia.org/wiki/Calocera_viscosa"
+  },
+  {
+    "russian_name": "Биспорелла цитрина",
+    "latin_name": "Calycina citrina",
+    "summary": "Calycina citrina (syn. Bisporella citrina) — мелкий ярко-жёлтый дискомицет, растущий группами на гниющей древесине лиственных деревьев. Плодовые тела в форме чашечек до 3 мм в диаметре. Токсичность неизвестна, в пищу не употребляется.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Bisporella_citrina_1.jpg",
+    "edible": "Неизвестно",
+    "habitat": "Гниющая древесина лиственных пород",
+    "wiki": "https://en.wikipedia.org/wiki/Calycina_citrina"
+  },
+  {
+    "russian_name": "Лисичка обыкновенная",
+    "latin_name": "Cantharellus cibarius",
+    "summary": "Лисичка обыкновенная (Cantharellus cibarius) — популярный съедобный гриб с ярко-жёлтой шляпкой и складчатым гименофором. Растёт в лиственных и хвойных лесах, часто большими группами. Обладает приятным фруктовым ароматом. Не поражается насекомыми.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Chanterelle_Cantharellus_cibarius.jpg",
+    "edible": "Съедобный",
+    "habitat": "Лиственные и хвойные леса, особенно берёзовые и смешанные",
+    "wiki": "https://ru.wikipedia.org/wiki/Cantharellus_cibarius"
+  },
+  {
+    "russian_name": "Трутовик чешуйчатый",
+    "latin_name": "Cerioporus squamosus",
+    "summary": "Трутовик чешуйчатый (Cerioporus squamosus) — съедобный гриб-трутовик с мясистой шляпкой, покрытой коричневатыми чешуйками. Растёт одиночно или группами на ослабленных лиственных деревьях. В пищу употребляют молодые экземпляры.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Polyporus_squamosus_Molter.jpg",
+    "edible": "Съедобный",
+    "habitat": "На живых и мёртвых стволах лиственных деревьев",
+    "wiki": "https://ru.wikipedia.org/wiki/Cerioporus_squamosus"
+  },
+  {
+    "russian_name": "Цетрария исландская",
+    "latin_name": "Cetraria islandica",
+    "summary": "Цетрария исландская (Cetraria islandica) — кустистый лишайник, широко используемый в медицине и как суррогат муки. Содержит усниновую кислоту, обладает противомикробным действием. Растёт в тундровой и лесной зонах на почве, коре деревьев.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Cetraria_islandica.jpg/330px-Cetraria_islandica.jpg",
+    "edible": "Съедобный",
+    "habitat": "Тундра, леса, на почве и коре деревьев",
+    "wiki": "https://ru.wikipedia.org/wiki/Cetraria_islandica"
+  },
+  {
+    "russian_name": "Хлороцибория сине-зеленоватая",
+    "latin_name": "Chlorociboria aeruginascens",
+    "summary": "Хлороцибория сине-зеленоватая (Chlorociboria aeruginascens) — дискомицет, древесина которого окрашивается в характерный сине-зелёный цвет из-за выделяемого пигмента ксилиндеин. Плодовые тела мелкие, сине-зелёные, чашевидные. Несъедобен.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Chlorociboria_aeruginascens-336907.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Гниющая древесина лиственных пород",
+    "wiki": "https://ru.wikipedia.org/wiki/Chlorociboria_aeruginascens"
+  },
+  {
+    "russian_name": "Хондростереум пурпурный",
+    "latin_name": "Chondrostereum purpureum",
+    "summary": "Хондростереум пурпурный (Chondrostereum purpureum) — гриб, вызывающий пурпуровую пятнистость корней деревьев и болезнь «свинцовый блеск» листьев. Плодовые тела кожистые, фиолетовые с белым краем. Несъедобен.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Chondrostereum_purpureum_051120A.jpg",
+    "edible": "Несъедобный",
+    "habitat": "На древесине лиственных пород",
+    "wiki": "https://ru.wikipedia.org/wiki/Chondrostereum_purpureum"
+  },
+  {
+    "russian_name": "Cladonia fimbriata",
+    "latin_name": "Cladonia fimbriata",
+    "summary": "Cladonia fimbriata — кустистый лишайник семейства Cladoniaceae, образующий характерные бокаловидные подеции. Широко распространён в умеренной зоне. Токсичность не изучена.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Cladonia_fimbrata_%286%29.jpg",
+    "edible": "Неизвестно",
+    "habitat": "Почва, гнилая древесина, основания деревьев",
+    "wiki": "https://en.wikipedia.org/wiki/Cladonia_fimbriata"
+  },
+  {
+    "russian_name": "Кладония оленья",
+    "latin_name": "Cladonia rangiferina",
+    "summary": "Кладония оленья (Cladonia rangiferina) — кустистый лишайник, основной корм северного оленя. Широко распространён в тундре и тайге. Содержит усниновую кислоту, проявляет антибиотическую активность. Используется как индикатор чистоты воздуха.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Cladonia_rangiferina_205412.jpg",
+    "edible": "Съедобный",
+    "habitat": "Тундра, леса, на почве",
+    "wiki": "https://ru.wikipedia.org/wiki/Cladonia_rangiferina"
+  },
+  {
+    "russian_name": "Кладония звездчатая",
+    "latin_name": "Cladonia stellaris",
+    "summary": "Кладония звездчатая (Cladonia stellaris) — кустистый лишайник, образующий плотные дерновинки из тонких разветвлённых веточек. Растёт в северных регионах. Служит кормом для оленей.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Cladonia_stellaris_habito.jpg",
+    "edible": "Неизвестно",
+    "habitat": "Тундра, леса, на почве",
+    "wiki": "https://ru.wikipedia.org/wiki/Cladonia_stellaris"
+  },
+  {
+    "russian_name": "Говорушка дымчатая",
+    "latin_name": "Clitocybe nebularis",
+    "summary": "Говорушка дымчатая (Clitocybe nebularis) — гриб с серо-дымчатой шляпкой и сладковатым запахом. В разных источниках оценивается как несъедобный или условно-съедобный, но часто вызывает расстройство желудка. Растёт в лесах большими группами.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Nevelzwam_%28nebularis%29_tussen_afgevallen_beukenblad_%28d.j.b.%29_01.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Лиственные и хвойные леса, на лесной подстилке",
+    "wiki": "https://ru.wikipedia.org/wiki/Clitocybe_nebularis"
+  },
+  {
+    "russian_name": "Сухлянка двухлетняя",
+    "latin_name": "Coltricia perennis",
+    "summary": "Сухлянка двухлетняя (Coltricia perennis) — многолетний трутовик с тонкой войлочной шляпкой коричневых оттенков, зонами. Растёт на почве в хвойных лесах. Несъедобен из-за жёсткой кожистой мякоти.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Coltricia_perennis_T65.jpg/330px-Coltricia_perennis_T65.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Почва в хвойных и смешанных лесах",
+    "wiki": "https://ru.wikipedia.org/wiki/Coltricia_perennis"
+  },
+  {
+    "russian_name": "Навозник рассеянный",
+    "latin_name": "Coprinellus disseminatus",
+    "summary": "Навозник рассеянный (Coprinellus disseminatus) — мелкий гриб, растущий большими плотными группами на гниющей древесине. Шляпка колокольчатая, мелкая. Несъедобен из-за маленьких размеров и тонкой мякоти.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Coprinellus_disseminatus_group.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Пни, валежник, гниющая древесина",
+    "wiki": "https://ru.wikipedia.org/wiki/Coprinellus_disseminatus"
+  },
+  {
+    "russian_name": "Навозник мерцающий",
+    "latin_name": "Coprinellus micaceus",
+    "summary": "Навозник мерцающий (Coprinellus micaceus) — гриб с яйцевидной, затем колокольчатой шляпкой, покрытой мерцающими зёрнышками. Растёт на древесных остатках. Несъедобен из-за быстрого автолиза и невысокого качества мякоти.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Coprinellus_micaceus_Glimmer-Tintling.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Гниющая древесина, пни, корни деревьев",
+    "wiki": "https://ru.wikipedia.org/wiki/Coprinellus_micaceus"
+  },
+  {
+    "russian_name": "Навозник серый",
+    "latin_name": "Coprinopsis atramentaria",
+    "summary": "Навозник серый (Coprinopsis atramentaria) — условно-съедобный гриб, вызывающий отравление при употреблении с алкоголем. Содержит коприн, блокирующий расщепление ацетальдегида. Растёт группами на богатой органикой почве.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Coprinus_atramentarius3.jpg/330px-Coprinus_atramentarius3.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Почва, богатая органикой, парки, огороды",
+    "wiki": "https://ru.wikipedia.org/wiki/Coprinopsis_atramentaria"
+  },
+  {
+    "russian_name": "Навозник белый",
+    "latin_name": "Coprinus comatus",
+    "summary": "Навозник белый (Coprinus comatus) — съедобный гриб с цилиндрической шляпкой, покрытой крупными чешуйками. В молодом возрасте пригоден в пищу, при созревании пластинки чернеют и гриб разлагается. Растёт на богатых почвах.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Coprinus_comatus_LC0117.jpg/330px-Coprinus_comatus_LC0117.jpg",
+    "edible": "Съедобный",
+    "habitat": "Поля, луга, парки, богатые перегноем почвы",
+    "wiki": "https://ru.wikipedia.org/wiki/Coprinus_comatus"
+  },
+  {
+    "russian_name": "Crucibulum laeve",
+    "latin_name": "Crucibulum laeve",
+    "summary": "Crucibulum laeve — гриб из семейства Nidulariaceae, образующий маленькие «птичьи гнёзда» с несколькими яйцевидными перидиолами. Растёт на древесных остатках. Съедобен, но из-за мелких размеров не представляет пищевой ценности.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Crucibulum-laeve-DSCF0307.JPG/250px-Crucibulum-laeve-DSCF0307.JPG",
+    "edible": "Съедобный",
+    "habitat": "Гниющая древесина, щепки, опилки",
+    "wiki": "https://en.wikipedia.org/wiki/Crucibulum_laeve"
+  },
+  {
+    "russian_name": "Дедалеопсис шершавый",
+    "latin_name": "Daedaleopsis confragosa",
+    "summary": "Дедалеопсис шершавый (Daedaleopsis confragosa) — трутовик с однолетними сидячими плодовыми телами. Верхняя поверхность буровато-серая, морщинистая. Растёт на древесине лиственных пород, вызывает белую гниль. Несъедобен.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Daedaleopsis_confragosa_-_Lindsey.jpg/330px-Daedaleopsis_confragosa_-_Lindsey.jpg",
+    "edible": "Несъедобный",
+    "habitat": "На древесине лиственных пород",
+    "wiki": "https://ru.wikipedia.org/wiki/Daedaleopsis_confragosa"
+  },
+  {
+    "russian_name": "Дедалеопсис трёхцветный",
+    "latin_name": "Daedaleopsis tricolor",
+    "summary": "Дедалеопсис трёхцветный (Daedaleopsis tricolor) — трутовик с зонистой шляпкой различных оттенков. Растёт на мёртвой древесине лиственных пород. Молодые плодовые тела съедобны, но быстро становятся жёсткими.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Daedaleopsis_tricolor_2025_G3.jpg/330px-Daedaleopsis_tricolor_2025_G3.jpg",
+    "edible": "Съедобный",
+    "habitat": "На древесине лиственных пород",
+    "wiki": "https://ru.wikipedia.org/wiki/Daedaleopsis_tricolor"
+  },
+  {
+    "russian_name": "Эверния мезоморфная",
+    "latin_name": "Evernia mesomorpha",
+    "summary": "Эверния мезоморфная (Evernia mesomorpha) — листоватый лишайник, растущий на ветвях деревьев. Содержит усниновую кислоту, используется в парфюмерии. Токсичность не изучена.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Evernia_mesomorpha_-_National_Museum_of_Nature_and_Science%2C_Tokyo_-_DSC07582.JPG/250px-Evernia_mesomorpha_-_National_Museum_of_Nature_and_Science%2C_Tokyo_-_DSC07582.JPG",
+    "edible": "Неизвестно",
+    "habitat": "На ветвях хвойных и лиственных деревьев",
+    "wiki": "https://ru.wikipedia.org/wiki/Evernia_mesomorpha"
+  },
+  {
+    "russian_name": "Эверния сливовая",
+    "latin_name": "Evernia prunastri",
+    "summary": "Эверния сливовая (Evernia prunastri), или дубовый мох — лишайник, широко используемый в парфюмерной промышленности как фиксатор запаха. Растёт на коре деревьев. Содержит антибиотические вещества.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Lichen_foliac%C3%A92..JPG/330px-Lichen_foliac%C3%A92..JPG",
+    "edible": "Неизвестно",
+    "habitat": "На коре лиственных деревьев, особенно дуба",
+    "wiki": "https://ru.wikipedia.org/wiki/Evernia_prunastri"
+  },
+  {
+    "russian_name": "Опёнок зимний",
+    "latin_name": "Flammulina velutipes",
+    "summary": "Опёнок зимний (Flammulina velutipes) — съедобный гриб, растущий в холодное время года. Шляпка медово-жёлтая, ножка бархатистая. Широко культивируется. В природе встречается на ослабленных деревьях, особенно ивах и тополях.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Flammulina_velutipes_on_a_tree.jpg/330px-Flammulina_velutipes_on_a_tree.jpg",
+    "edible": "Съедобный",
+    "habitat": "На ослабленных лиственных деревьях, пнях",
+    "wiki": "https://ru.wikipedia.org/wiki/Flammulina_velutipes"
+  },
+  {
+    "russian_name": "Трутовик настоящий",
+    "latin_name": "Fomes fomentarius",
+    "summary": "Трутовик настоящий (Fomes fomentarius) — многолетний гриб-трутовик копытообразной формы, серого цвета. Используется для изготовления трута. Растёт на стволах берёзы. Несъедобен из-за очень жёсткой мякоти.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Fomes_fomentarius_2009_G2.jpg/330px-Fomes_fomentarius_2009_G2.jpg",
+    "edible": "Несъедобный",
+    "habitat": "На стволах берёзы",
+    "wiki": "https://ru.wikipedia.org/wiki/Fomes_fomentarius"
+  },
+  {
+    "russian_name": "Трутовик берёзовый",
+    "latin_name": "Fomitopsis betulina",
+    "summary": "Трутовик берёзовый (Fomitopsis betulina) — гриб-трутовик, специфичный для берёзы. Молодые плодовые тела съедобны, но жёстковаты. Старые грибы используются как трут. Вызывает бурую гниль древесины.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Piptoporus_betulinus.jpg/330px-Piptoporus_betulinus.jpg",
+    "edible": "Съедобный",
+    "habitat": "На стволах берёз",
+    "wiki": "https://ru.wikipedia.org/wiki/Fomitopsis_betulina"
+  },
+  {
+    "russian_name": "Трутовик окаймлённый",
+    "latin_name": "Fomitopsis pinicola",
+    "summary": "Трутовик окаймлённый (Fomitopsis pinicola) — многолетний трутовик с твёрдой шляпкой, имеющей красноватую окаймлённую зону. Растёт на хвойных деревьях. Несъедобен. Вызывает бурую гниль древесины.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Fomitopsis_pinicola_109142.jpg",
+    "edible": "Несъедобный",
+    "habitat": "На хвойных породах, реже на лиственных",
+    "wiki": "https://ru.wikipedia.org/wiki/Fomitopsis_pinicola"
+  },
+  {
+    "russian_name": "Трутовик плоский",
+    "latin_name": "Ganoderma applanatum",
+    "summary": "Трутовик плоский (Ganoderma applanatum) — многолетний трутовик с плоской шляпкой, покрытой коричневой коркой. Растёт на живых и мёртвых деревьях. Несъедобен. Используется в китайской медицине.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Ganoderma_applanatum_2010_G1.jpg",
+    "edible": "Несъедобный",
+    "habitat": "На стволах лиственных деревьев",
+    "wiki": "https://ru.wikipedia.org/wiki/Ganoderma_applanatum"
+  },
+  {
+    "russian_name": "Graphis scripta",
+    "latin_name": "Graphis scripta",
+    "summary": "Graphis scripta — корковый лишайник, гифы которого напоминают иероглифы на коре деревьев. Широко распространён в умеренной зоне. Токсичность не изучена.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Graphis_scripta_%28EU%29.jpg",
+    "edible": "Неизвестно",
+    "habitat": "Кора лиственных деревьев",
+    "wiki": "https://en.wikipedia.org/wiki/Graphis_scripta"
+  },
+  {
+    "russian_name": "Строчок обыкновенный",
+    "latin_name": "Gyromitra esculenta",
+    "summary": "Строчок обыкновенный (Gyromitra esculenta) — ядовитый гриб, содержащий гиромитрин. При недостаточной обработке вызывает тяжёлые отравления. Шляпка коричневая, мозговидная, неправильной формы. Растёт в сосновых лесах на песчаной почве.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Fr%C3%BChjahrslorchel.JPG",
+    "edible": "Ядовитый",
+    "habitat": "Хвойные леса, гари, песчаные почвы",
+    "wiki": "https://ru.wikipedia.org/wiki/Gyromitra_esculenta"
+  },
+  {
+    "russian_name": "Строчок гигантский",
+    "latin_name": "Gyromitra gigas",
+    "summary": "Строчок гигантский (Gyromitra gigas) — ядовитый гриб, близкий к строчку обыкновенному, содержащий те же токсины. Отличается более светлой окраской шляпки и бо́льшими размерами. Растёт в лиственных и хвойных лесах.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Gyromitra_gigas_85397.jpg/250px-Gyromitra_gigas_85397.jpg",
+    "edible": "Ядовитый",
+    "habitat": "Леса, особенно в местах с песчаной почвой",
+    "wiki": "https://ru.wikipedia.org/wiki/Gyromitra_gigas"
+  },
+  {
+    "russian_name": "Строчок осенний",
+    "latin_name": "Gyromitra infula",
+    "summary": "Строчок осенний (Gyromitra infula) — ядовитый гриб с седловидной шляпкой красно-коричневого цвета. Появляется в конце лета — осенью. Содержит гиромитрин, вызывающий тяжёлые отравления.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Gyromitra_infula_Sasata.jpg/250px-Gyromitra_infula_Sasata.jpg",
+    "edible": "Ядовитый",
+    "habitat": "Хвойные леса, на гниющей древесине",
+    "wiki": "https://ru.wikipedia.org/wiki/Gyromitra_infula"
+  },
+  {
+    "russian_name": "Ежовик коралловидный",
+    "latin_name": "Hericium coralloides",
+    "summary": "Ежовик коралловидный (Hericium coralloides) — съедобный гриб с коралловидными плодовыми телами и свисающими шипиками. Растёт на повреждённой древесине. Встречается редко, занесён в Красные книги некоторых регионов.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/2009-09-25_Hericium_coralloides_%28Scop.%29_Pers_58068_crop.jpg",
+    "edible": "Съедобный",
+    "habitat": "На гниющей древесине лиственных пород",
+    "wiki": "https://ru.wikipedia.org/wiki/Hericium_coralloides"
+  },
+  {
+    "russian_name": "Ложная лисичка",
+    "latin_name": "Hygrophoropsis aurantiaca",
+    "summary": "Ложная лисичка (Hygrophoropsis aurantiaca) — гриб, часто принимаемый за съедобную лисичку. Отличается оранжевой пластинчатой шляпкой и неприятным запахом. Считается несъедобным или условно-съедобным, может вызывать расстройство желудка.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Hygrophoropsis_aurantiaca_241718.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Хвойные и смешанные леса, на почве",
+    "wiki": "https://ru.wikipedia.org/wiki/Hygrophoropsis_aurantiaca"
+  },
+  {
+    "russian_name": "Ложноопёнок серно-жёлтый",
+    "latin_name": "Hypholoma fasciculare",
+    "summary": "Ложноопёнок серно-жёлтый (Hypholoma fasciculare) — ядовитый гриб, растущий большими группами на пнях и валежнике. Отличается серно-жёлтым цветом пластинок и горьким вкусом. Содержит токсины, вызывающие расстройство пищеварения.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Hypholoma_fasciculare_Queteraro.jpg",
+    "edible": "Ядовитый",
+    "habitat": "Гниющая древесина, пни, корни",
+    "wiki": "https://ru.wikipedia.org/wiki/Hypholoma_fasciculare"
+  },
+  {
+    "russian_name": "Ложноопёнок кирпично-красный",
+    "latin_name": "Hypholoma lateritium",
+    "summary": "Ложноопёнок кирпично-красный (Hypholoma lateritium) — условно-съедобный гриб, но из-за горького вкуса обычно не употребляется. Отличается кирпично-красной шляпкой. Растёт на пнях и валежнике, часто большими группами.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/HypholomaSublateritium.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Гниющая древесина, пни лиственных пород",
+    "wiki": "https://ru.wikipedia.org/wiki/Hypholoma_lateritium"
+  },
+  {
+    "russian_name": "Hypogymnia physodes",
+    "latin_name": "Hypogymnia physodes",
+    "summary": "Hypogymnia physodes — листоватый лишайник, широко используемый для оценки загрязнения воздуха. Растёт на коре деревьев. Токсичность не изучена.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Hypogymnia_physodes.jpeg/250px-Hypogymnia_physodes.jpeg",
+    "edible": "Неизвестно",
+    "habitat": "Кора хвойных и лиственных деревьев",
+    "wiki": "https://en.wikipedia.org/wiki/Hypogymnia_physodes"
+  },
+  {
+    "russian_name": "Польский гриб",
+    "latin_name": "Imleria badia",
+    "summary": "Польский гриб (Imleria badia) — ценный съедобный гриб, близкий к моховикам. Шляпка каштаново-коричневая, трубчатый слой желтоватый. Мякоть белая, на срезе синеет. Растёт в хвойных и смешанных лесах.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Imleria_badia_-_Maronenr%C3%B6hrling_cropped.jpg/330px-Imleria_badia_-_Maronenr%C3%B6hrling_cropped.jpg",
+    "edible": "Съедобный",
+    "habitat": "Хвойные и лиственные леса",
+    "wiki": "https://ru.wikipedia.org/wiki/Imleria_badia"
+  },
+  {
+    "russian_name": "Чага (гриб)",
+    "latin_name": "Inonotus obliquus",
+    "summary": "Чага (Inonotus obliquus) — стерильная форма трутовика косотрубчатого, паразитирующего на берёзе. Используется в народной медицине как противоопухолевое и противогастритное средство. Настой чаги улучшает иммунитет.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Inonotus_obliquus.jpg/330px-Inonotus_obliquus.jpg",
+    "edible": "Несъедобный",
+    "habitat": "На стволах берёз",
+    "wiki": "https://ru.wikipedia.org/wiki/Inonotus_obliquus"
+  },
+  {
+    "russian_name": "Опёнок летний",
+    "latin_name": "Kuehneromyces mutabilis",
+    "summary": "Опёнок летний (Kuehneromyces mutabilis) — съедобный гриб, растущий с весны до осени на лиственной древесине. Отличается изменчивой окраской шляпки и наличием кольца. Ценится за вкус и аромат.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Kuehneromyces_mutabilis_-_Pholiote_changeante.JPG/330px-Kuehneromyces_mutabilis_-_Pholiote_changeante.JPG",
+    "edible": "Съедобный",
+    "habitat": "Гниющая древесина лиственных пород, пни",
+    "wiki": "https://ru.wikipedia.org/wiki/Kuehneromyces_mutabilis"
+  },
+  {
+    "russian_name": "Рыжик настоящий",
+    "latin_name": "Lactarius deliciosus",
+    "summary": "Рыжик настоящий (Lactarius deliciosus) — ценный съедобный гриб с оранжевой шляпкой и рыжеватым млечным соком. Растёт в сосновых лесах. Подходит для засолки и жарки.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/2009-09-28_Lactarius_deliciosus_cropped.jpg/250px-2009-09-28_Lactarius_deliciosus_cropped.jpg",
+    "edible": "Съедобный",
+    "habitat": "Хвойные леса, особенно сосновые",
+    "wiki": "https://ru.wikipedia.org/wiki/Lactarius_deliciosus"
+  },
+  {
+    "russian_name": "Волнушка розовая",
+    "latin_name": "Lactarius torminosus",
+    "summary": "Волнушка розовая (Lactarius torminosus) — условно-съедобный гриб, требующий тщательной обработки. Растёт в берёзовых лесах. Млечный сок жгучий, горький. При засолке становится безопасным.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Lactarius_torminosus_041031w.jpg/330px-Lactarius_torminosus_041031w.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Берёзовые и смешанные леса",
+    "wiki": "https://ru.wikipedia.org/wiki/Lactarius_torminosus"
+  },
+  {
+    "russian_name": "Груздь чёрный",
+    "latin_name": "Lactarius turpis",
+    "summary": "Груздь чёрный (Lactarius turpis) — условно-съедобный гриб, растущий в берёзовых лесах. Шляпка оливково-чёрная, млечный сок белый, жгучий. Считается безопасным после отваривания или засолки.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/2011-09-17_Lactarius_turpis_%28Weinm.%29_Fr_169821_cropped.jpg/330px-2011-09-17_Lactarius_turpis_%28Weinm.%29_Fr_169821_cropped.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Берёзовые и смешанные леса",
+    "wiki": "https://ru.wikipedia.org/wiki/Lactarius_turpis"
+  },
+  {
+    "russian_name": "Трутовик серно-жёлтый",
+    "latin_name": "Laetiporus sulphureus",
+    "summary": "Трутовик серно-жёлтый (Laetiporus sulphureus) — съедобный гриб-трутовик, растущий на стволах деревьев. Молодые плодовые тела мясистые, обладают кисловатым вкусом. Вызывает бурую гниль древесины.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hortus_Haren_18-05-2019._%28actm.%29_03.jpg/330px-Hortus_Haren_18-05-2019._%28actm.%29_03.jpg",
+    "edible": "Съедобный",
+    "habitat": "На стволах лиственных деревьев",
+    "wiki": "https://ru.wikipedia.org/wiki/Laetiporus_sulphureus"
+  },
+  {
+    "russian_name": "Leccinum albostipitatum",
+    "latin_name": "Leccinum albostipitatum",
+    "summary": "Leccinum albostipitatum — съедобный гриб из семейства болетовых, растущий в микоризе с тополями. Отличается беловатой ножкой с темными чешуйками. Распространён в Европе.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/2006_Leccinum_albostipitatum_crop.jpg/250px-2006_Leccinum_albostipitatum_crop.jpg",
+    "edible": "Съедобный",
+    "habitat": "В микоризе с тополями, в лиственных лесах",
+    "wiki": "https://en.wikipedia.org/wiki/Leccinum_albostipitatum"
+  },
+  {
+    "russian_name": "Подосиновик красный",
+    "latin_name": "Leccinum aurantiacum",
+    "summary": "Подосиновик красный (Leccinum aurantiacum) — съедобный гриб, образующий микоризу с осиной. Шляпка ярко-оранжевая, ножка с тёмными чешуйками. Мякоть на срезе быстро темнеет. Растёт с июня по октябрь.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Leccinum_aurantiacum.jpg/330px-Leccinum_aurantiacum.jpg",
+    "edible": "Съедобный",
+    "habitat": "Под осинами, в лиственных и смешанных лесах",
+    "wiki": "https://ru.wikipedia.org/wiki/Leccinum_aurantiacum"
+  },
+  {
+    "russian_name": "Подберёзовик обыкновенный",
+    "latin_name": "Leccinum scabrum",
+    "summary": "Подберёзовик обыкновенный (Leccinum scabrum) — съедобный гриб, образующий микоризу с берёзой. Шляпка различных оттенков коричневого, ножка с тёмными чешуйками. Растёт в берёзовых и смешанных лесах.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/2007-10-13_Leccinum_scabrum_%28Bull.%29_Gray_12300_crop.jpg/330px-2007-10-13_Leccinum_scabrum_%28Bull.%29_Gray_12300_crop.jpg",
+    "edible": "Съедобный",
+    "habitat": "Берёзовые и смешанные леса",
+    "wiki": "https://ru.wikipedia.org/wiki/Leccinum_scabrum"
+  },
+  {
+    "russian_name": "Подосиновик жёлто-бурый",
+    "latin_name": "Leccinum versipelle",
+    "summary": "Подосиновик жёлто-бурый (Leccinum versipelle) — съедобный гриб, растущий под осиной и берёзой. Шляпка желтовато-бурая, ножка с чёрными чешуйками. Мякоть плотная, на срезе темнеет.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Boletus_versipellis.jpg/330px-Boletus_versipellis.jpg",
+    "edible": "Съедобный",
+    "habitat": "Под осинами и берёзами",
+    "wiki": "https://ru.wikipedia.org/wiki/Leccinum_versipelle"
+  },
+  {
+    "russian_name": "Рядовка фиолетовая",
+    "latin_name": "Lepista nuda",
+    "summary": "Рядовка фиолетовая (Lepista nuda) — условно-съедобный гриб с фиолетовой шляпкой. Растёт в лесах, парках. После термической обработки пригоден в пищу. Обладает характерным запахом.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Lepista_nuda.jpg/330px-Lepista_nuda.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Леса, сады, парки",
+    "wiki": "https://ru.wikipedia.org/wiki/Lepista_nuda"
+  },
+  {
+    "russian_name": "Лобария лёгочная",
+    "latin_name": "Lobaria pulmonaria",
+    "summary": "Лобария лёгочная (Lobaria pulmonaria) — листоватый лишайник, чувствительный к загрязнению воздуха. Растёт на стволах деревьев, используется как индикатор чистоты воздуха. В народной медицине применяется при лёгочных заболеваниях.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Lobaria_pulmonaria_010108c.jpg",
+    "edible": "Неизвестно",
+    "habitat": "Стволы старых деревьев",
+    "wiki": "https://ru.wikipedia.org/wiki/Lobaria_pulmonaria"
+  },
+  {
+    "russian_name": "Дождевик шиповатый",
+    "latin_name": "Lycoperdon perlatum",
+    "summary": "Дождевик шиповатый (Lycoperdon perlatum) — съедобный гриб, растущий в лесах. Плодовое тело округлое, белое, покрыто шипиками. Молодые грибы съедобны, мякоть белая и упругая, с возрастом темнеет.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Single_lycoperdon_perlatum.jpg",
+    "edible": "Съедобный",
+    "habitat": "Леса, луга, поля",
+    "wiki": "https://ru.wikipedia.org/wiki/Lycoperdon_perlatum"
+  },
+  {
+    "russian_name": "Гриб-зонтик пёстрый",
+    "latin_name": "Macrolepiota procera",
+    "summary": "Гриб-зонтик пёстрый (Macrolepiota procera) — один из лучших съедобных грибов. Шляпка большая, с тёмными чешуйками, ножка длинная. Растёт в светлых лесах, на полянах. Молодые грибы особенно вкусны.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Parasol-Macrolepiota-procera.jpg",
+    "edible": "Съедобный",
+    "habitat": "Светлые леса, поляны, опушки",
+    "wiki": "https://ru.wikipedia.org/wiki/Macrolepiota_procera"
+  },
+  {
+    "russian_name": "Merulius tremellosus",
+    "latin_name": "Merulius tremellosus",
+    "summary": "Merulius tremellosus — гриб-трутовик с желеобразными плодовыми телами, растущий на гниющей древесине. Несъедобен из-за маленьких размеров и невысокого качества мякоти.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Merulius_tremellosus_%288241223536%29.jpg/250px-Merulius_tremellosus_%288241223536%29.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Гниющая древесина",
+    "wiki": "https://en.wikipedia.org/wiki/Merulius_tremellosus"
+  },
+  {
+    "russian_name": "Мутинус Равенеля",
+    "latin_name": "Mutinus ravenelii",
+    "summary": "Мутинус Равенеля (Mutinus ravenelii) — гриб семейства Весёлковые, с неприятным запахом, привлекающим насекомых. Съедобен в стадии яйца, но редко употребляется в пищу.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Mutinus_ravenelii.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Почва, богатая органикой",
+    "wiki": "https://ru.wikipedia.org/wiki/Mutinus_ravenelii"
+  },
+  {
+    "russian_name": "Нектрия киноварно-красная",
+    "latin_name": "Nectria cinnabarina",
+    "summary": "Нектрия киноварно-красная (Nectria cinnabarina) — гриб-аскомицет, образующий ярко-красные плодовые тела на коре деревьев. Несъедобен. Вызывает некроз коры.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Nectria_cinnabarina.jpg",
+    "edible": "Несъедобный",
+    "habitat": "На ветвях лиственных деревьев",
+    "wiki": "https://ru.wikipedia.org/wiki/Nectria_cinnabarina"
+  },
+  {
+    "russian_name": "Панеллюс вяжущий",
+    "latin_name": "Panellus stipticus",
+    "summary": "Панеллюс вяжущий (Panellus stipticus) — гриб с кожистой шляпкой желтоватого цвета. Несъедобен из-за горького вкуса. Известен биолюминесценцией некоторых штаммов. Растёт на древесине.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Panellus_stipticus_%2837162668243%29.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Гниющая древесина",
+    "wiki": "https://ru.wikipedia.org/wiki/Panellus_stipticus"
+  },
+  {
+    "russian_name": "Пармелия бороздчатая",
+    "latin_name": "Parmelia sulcata",
+    "summary": "Пармелия бороздчатая (Parmelia sulcata) — широко распространённый лишайник, растущий на коре деревьев. Используется как биоиндикатор загрязнения воздуха. Токсичность не изучена.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Parmelia_sulcata_-_Lindsey.jpg",
+    "edible": "Неизвестно",
+    "habitat": "Кора деревьев",
+    "wiki": "https://ru.wikipedia.org/wiki/Parmelia_sulcata"
+  },
+  {
+    "russian_name": "Свинушка тонкая",
+    "latin_name": "Paxillus involutus",
+    "summary": "Свинушка тонкая (Paxillus involutus) — ядовитый гриб, вызывающий разрушение эритроцитов. Ранее считался условно-съедобным, но вызывает тяжёлые отравления. Растёт в лесах на почве.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Navadne_podvihanke_%28Paxillus_involutus%29.jpg",
+    "edible": "Ядовитый",
+    "habitat": "Лиственные и хвойные леса",
+    "wiki": "https://ru.wikipedia.org/wiki/Paxillus_involutus"
+  },
+  {
+    "russian_name": "Пельтигера пупырчатая",
+    "latin_name": "Peltigera aphthosa",
+    "summary": "Пельтигера пупырчатая (Peltigera aphthosa) — крупный листоватый лишайник, растущий на почве и камнях. Содержит вещество, оказывающее противовоспалительное действие. Токсичность не изучена.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Gr%C3%B8nnever.jpg",
+    "edible": "Неизвестно",
+    "habitat": "Почва, камни",
+    "wiki": "https://ru.wikipedia.org/wiki/Peltigera_aphthosa"
+  },
+  {
+    "russian_name": "Peltigera praetextata",
+    "latin_name": "Peltigera praetextata",
+    "summary": "Peltigera praetextata — крупный лишайник, характерный для северных регионов. Токсичность не изучена.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Peltigera_praetextata_P34_%2813%29.JPG/250px-Peltigera_praetextata_P34_%2813%29.JPG",
+    "edible": "Неизвестно",
+    "habitat": "Почва",
+    "wiki": "https://en.wikipedia.org/wiki/Peltigera_praetextata"
+  },
+  {
+    "russian_name": "Феофисция округлая",
+    "latin_name": "Phaeophyscia orbicularis",
+    "summary": "Феофисция округлая (Phaeophyscia orbicularis) — лишайник, растущий на коре деревьев. Токсичность не изучена.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Phaeophyscia_orbicularis_IMG_2384.JPG/330px-Phaeophyscia_orbicularis_IMG_2384.JPG",
+    "edible": "Неизвестно",
+    "habitat": "Кора деревьев",
+    "wiki": "https://ru.wikipedia.org/wiki/Phaeophyscia_orbicularis"
+  },
+  {
+    "russian_name": "Весёлка обыкновенная",
+    "latin_name": "Phallus impudicus",
+    "summary": "Весёлка обыкновенная (Phallus impudicus) — съедобный гриб в стадии яйца. Обладает противовоспалительными свойствами. Растёт в лесах. Взрослые грибы издают неприятный запах.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/2010-09-26_Phallus_impudicus_crop.jpg/330px-2010-09-26_Phallus_impudicus_crop.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Леса, парки",
+    "wiki": "https://ru.wikipedia.org/wiki/Phallus_impudicus"
+  },
+  {
+    "russian_name": "Трутовик ложный",
+    "latin_name": "Phellinus igniarius",
+    "summary": "Трутовик ложный (Phellinus igniarius) — многолетний трутовик, паразитирующий на деревьях. Вызывает белую гниль древесины. Несъедобен. Имеет твёрдое копытообразное плодовое тело.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Phellinus_igniarius_Oak_2009_G1.jpg/330px-Phellinus_igniarius_Oak_2009_G1.jpg",
+    "edible": "Несъедобный",
+    "habitat": "На стволах деревьев",
+    "wiki": "https://ru.wikipedia.org/wiki/Phellinus_igniarius"
+  },
+  {
+    "russian_name": "Phellinus tremulae",
+    "latin_name": "Phellinus tremulae",
+    "summary": "Phellinus tremulae — трутовик, поражающий осину. Вызывает стволовую гниль. Несъедобен.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/2007-03-04_Phellinus_tremulae_1.jpg/250px-2007-03-04_Phellinus_tremulae_1.jpg",
+    "edible": "Несъедобный",
+    "habitat": "На осинах",
+    "wiki": "https://en.wikipedia.org/wiki/Phellinus_tremulae"
+  },
+  {
+    "russian_name": "Phlebia radiata",
+    "latin_name": "Phlebia radiata",
+    "summary": "Phlebia radiata — корковый гриб оранжевого цвета. Несъедобен.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Phlebia_radiata_fungus.jpg/250px-Phlebia_radiata_fungus.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Гниющая древесина",
+    "wiki": "https://en.wikipedia.org/wiki/Phlebia_radiata"
+  },
+  {
+    "russian_name": "Pholiota aurivella",
+    "latin_name": "Pholiota aurivella",
+    "summary": "Pholiota aurivella — съедобный гриб, но из-за горьковатого вкуса и необходимости отваривания редко собирается. Растёт на древесине лиственных деревьев.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Pholiota_aurivella_2018_G1.jpg/250px-Pholiota_aurivella_2018_G1.jpg",
+    "edible": "Съедобный",
+    "habitat": "Гниющая древесина",
+    "wiki": "https://en.wikipedia.org/wiki/Pholiota_aurivella"
+  },
+  {
+    "russian_name": "Чешуйчатка обыкновенная",
+    "latin_name": "Pholiota squarrosa",
+    "summary": "Чешуйчатка обыкновенная (Pholiota squarrosa) — условно-съедобный гриб, требующий отваривания. Растёт группами на пнях и валежнике. Шляпка покрыта крупными коричневыми чешуйками.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Pholiota_squarrosa1.JPG/330px-Pholiota_squarrosa1.JPG",
+    "edible": "Несъедобный",
+    "habitat": "Гниющая древесина",
+    "wiki": "https://ru.wikipedia.org/wiki/Pholiota_squarrosa"
+  },
+  {
+    "russian_name": "Фисция восходящая",
+    "latin_name": "Physcia adscendens",
+    "summary": "Фисция восходящая (Physcia adscendens) — лишайник с лопастями, образующими розетки. Токсичность не изучена.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Physcia_adscendens_102628057.jpg/330px-Physcia_adscendens_102628057.jpg",
+    "edible": "Неизвестно",
+    "habitat": "Кора деревьев",
+    "wiki": "https://ru.wikipedia.org/wiki/Physcia_adscendens"
+  },
+  {
+    "russian_name": "Platismatia glauca",
+    "latin_name": "Platismatia glauca",
+    "summary": "Platismatia glauca — лишайник, растущий на коре деревьев. Токсичность не изучена.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Platismatia_glauca_101581144.jpg/250px-Platismatia_glauca_101581144.jpg",
+    "edible": "Неизвестно",
+    "habitat": "Кора деревьев",
+    "wiki": "https://en.wikipedia.org/wiki/Platismatia_glauca"
+  },
+  {
+    "russian_name": "Вёшенка обыкновенная",
+    "latin_name": "Pleurotus ostreatus",
+    "summary": "Вёшенка обыкновенная (Pleurotus ostreatus) — ценный съедобный гриб, культивируемый по всему миру. Растёт на древесине. Обладает приятным вкусом и ароматом. Содержит вещества, снижающие уровень холестерина.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Pleurotus_ostreatus_JPG7.jpg/330px-Pleurotus_ostreatus_JPG7.jpg",
+    "edible": "Съедобный",
+    "habitat": "На древесине лиственных пород",
+    "wiki": "https://ru.wikipedia.org/wiki/Pleurotus_ostreatus"
+  },
+  {
+    "russian_name": "Вёшенка лёгочная",
+    "latin_name": "Pleurotus pulmonarius",
+    "summary": "Вёшенка лёгочная (Pleurotus pulmonarius) — съедобный гриб, близкий к вёшенке обыкновенной. Отличается более светлой окраской шляпки. Растёт на лиственной древесине.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Pleurotus_pulmonarius.jpg/330px-Pleurotus_pulmonarius.jpg",
+    "edible": "Съедобный",
+    "habitat": "На древесине лиственных пород",
+    "wiki": "https://ru.wikipedia.org/wiki/Pleurotus_pulmonarius"
+  },
+  {
+    "russian_name": "Псевдеверния зернистая",
+    "latin_name": "Pseudevernia furfuracea",
+    "summary": "Псевдеверния зернистая (Pseudevernia furfuracea) — лишайник, растущий на коре деревьев. Токсичность не изучена.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Pseudeverniafurfuracea.jpg/330px-Pseudeverniafurfuracea.jpg",
+    "edible": "Неизвестно",
+    "habitat": "Кора деревьев",
+    "wiki": "https://ru.wikipedia.org/wiki/Pseudevernia_furfuracea"
+  },
+  {
+    "russian_name": "Ритисма кленовая",
+    "latin_name": "Rhytisma acerinum",
+    "summary": "Ритисма кленовая (Rhytisma acerinum) — гриб, вызывающий чёрную пятнистость листьев клёна. Несъедобен. Плодовые тела чёрные, выпуклые.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Tar_spot_fungus_%2876170%29.jpg",
+    "edible": "Несъедобный",
+    "habitat": "На листьях клёна",
+    "wiki": "https://ru.wikipedia.org/wiki/Rhytisma_acerinum"
+  },
+  {
+    "russian_name": "Вёшенка осенняя",
+    "latin_name": "Sarcomyxa serotina",
+    "summary": "Вёшенка осенняя (Sarcomyxa serotina) — съедобный гриб, растущий поздней осенью. Отличается зеленовато-оливковой шляпкой. Растёт на древесине. Требует предварительной кулинарной обработки.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/2012-10-16_Sarcomyxa_serotina_%28Pers.%29_P._Karst_272414.jpg",
+    "edible": "Съедобный",
+    "habitat": "На древесине",
+    "wiki": "https://ru.wikipedia.org/wiki/Sarcomyxa_serotina"
+  },
+  {
+    "russian_name": "Саркосцифа австрийская",
+    "latin_name": "Sarcoscypha austriaca",
+    "summary": "Саркосцифа австрийская (Sarcoscypha austriaca) — съедобный гриб с ярко-красными чашевидными плодовыми телами. Растёт на ветвях. Малоизвестный съедобный гриб.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Sarcoscypha_austriaca_81949.jpg",
+    "edible": "Съедобный",
+    "habitat": "На ветвях деревьев",
+    "wiki": "https://ru.wikipedia.org/wiki/Sarcoscypha_austriaca"
+  },
+  {
+    "russian_name": "Саркосома шаровидная",
+    "latin_name": "Sarcosoma globosum",
+    "summary": "Саркосома шаровидная (Sarcosoma globosum) — несъедобный гриб, растущий в хвойных лесах. Плодовое тело шаровидное, тёмно-коричневое.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Bombmurkla.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Почва",
+    "wiki": "https://ru.wikipedia.org/wiki/Sarcosoma_globosum"
+  },
+  {
+    "russian_name": "Щелелистник обыкновенный",
+    "latin_name": "Schizophyllum commune",
+    "summary": "Щелелистник обыкновенный (Schizophyllum commune) — широко распространённый гриб, растущий на древесине. Съедобен, но требует длительной кулинарной обработки. Плодовые тела кожистые, сероватые.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Schizophyllum_commune_%28Split_gill%29_%2833389628036%29.jpg",
+    "edible": "Съедобный",
+    "habitat": "На древесине",
+    "wiki": "https://ru.wikipedia.org/wiki/Schizophyllum_commune"
+  },
+  {
+    "russian_name": "Stereum hirsutum",
+    "latin_name": "Stereum hirsutum",
+    "summary": "Stereum hirsutum — трутовик, вызывающий белую гниль древесины. Несъедобен. Плодовые тела жёсткие, опушённые.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Striegeliger_Schichtpilz-Stereum_hirsutum-20191216-RM-150832.jpg",
+    "edible": "Несъедобный",
+    "habitat": "На древесине",
+    "wiki": "https://en.wikipedia.org/wiki/Stereum_hirsutum"
+  },
+  {
+    "russian_name": "Строфария сине-зелёная",
+    "latin_name": "Stropharia aeruginosa",
+    "summary": "Строфария сине-зелёная (Stropharia aeruginosa) — гриб с сине-зелёной шляпкой, покрытой белыми хлопьями. Несъедобен. Растёт на почве в лесах.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Stropharia.aeruginosa.-.lindsey.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Почва",
+    "wiki": "https://ru.wikipedia.org/wiki/Stropharia_aeruginosa"
+  },
+  {
+    "russian_name": "Маслёнок зернистый",
+    "latin_name": "Suillus granulatus",
+    "summary": "Маслёнок зернистый (Suillus granulatus) — съедобный гриб, растущий в сосновых лесах. Шляпка маслянистая, коричневая. Ножка без кольца.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/K%C3%B6rnchen-R%C3%B6hrling_Suillus_granulatus_1.jpg",
+    "edible": "Съедобный",
+    "habitat": "Сосновые леса",
+    "wiki": "https://ru.wikipedia.org/wiki/Suillus_granulatus"
+  },
+  {
+    "russian_name": "Маслёнок лиственничный",
+    "latin_name": "Suillus grevillei",
+    "summary": "Маслёнок лиственничный (Suillus grevillei) — съедобный гриб, растущий в лиственничных лесах. Шляпка ярко-жёлтая, маслянистая.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Suill.grev.jpg",
+    "edible": "Съедобный",
+    "habitat": "Лиственничные леса",
+    "wiki": "https://ru.wikipedia.org/wiki/Suillus_grevillei"
+  },
+  {
+    "russian_name": "Маслёнок обыкновенный",
+    "latin_name": "Suillus luteus",
+    "summary": "Маслёнок обыкновенный (Suillus luteus) — съедобный гриб, растущий в сосновых лесах. Шляпка маслянистая, тёмно-коричневая. Ножка с кольцом.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Suillus_luteus_475376.jpg",
+    "edible": "Съедобный",
+    "habitat": "Сосновые леса",
+    "wiki": "https://ru.wikipedia.org/wiki/Suillus_luteus"
+  },
+  {
+    "russian_name": "Траметес жёстковолосистый",
+    "latin_name": "Trametes hirsuta",
+    "summary": "Траметес жёстковолосистый (Trametes hirsuta) — трутовик, вызывающий белую гниль. Несъедобен. Поверхность шляпки жёстко-волосистая, сероватая.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Trametes_hirsuta_-_Baumpilz_080210_1.jpg/330px-Trametes_hirsuta_-_Baumpilz_080210_1.jpg",
+    "edible": "Несъедобный",
+    "habitat": "На древесине",
+    "wiki": "https://ru.wikipedia.org/wiki/Trametes_hirsuta"
+  },
+  {
+    "russian_name": "Trametes ochracea",
+    "latin_name": "Trametes ochracea",
+    "summary": "Trametes ochracea — трутовик, близкий к траметесу разноцветному. Несъедобен.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Trametes_ochracea_a3_%288%29.jpg/250px-Trametes_ochracea_a3_%288%29.jpg",
+    "edible": "Несъедобный",
+    "habitat": "На древесине",
+    "wiki": "https://en.wikipedia.org/wiki/Trametes_ochracea"
+  },
+  {
+    "russian_name": "Траметес разноцветный",
+    "latin_name": "Trametes versicolor",
+    "summary": "Траметес разноцветный (Trametes versicolor) — трутовик с зонистой шляпкой. Несъедобен. Используется в медицине. Растёт на древесине.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Stumpfungus.jpg/330px-Stumpfungus.jpg",
+    "edible": "Несъедобный",
+    "habitat": "На древесине",
+    "wiki": "https://ru.wikipedia.org/wiki/Trametes_versicolor"
+  },
+  {
+    "russian_name": "Дрожалка оранжевая",
+    "latin_name": "Tremella mesenterica",
+    "summary": "Дрожалка оранжевая (Tremella mesenterica) — съедобный гриб, растёт на древесине. Плодовое тело студенистое, жёлто-оранжевое.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Tremella_mesenterica_JPL2_cropped.jpg/330px-Tremella_mesenterica_JPL2_cropped.jpg",
+    "edible": "Съедобный",
+    "habitat": "На древесине",
+    "wiki": "https://ru.wikipedia.org/wiki/Tremella_mesenterica"
+  },
+  {
+    "russian_name": "Трихаптум двоякий",
+    "latin_name": "Trichaptum biforme",
+    "summary": "Трихаптум двоякий (Trichaptum biforme) — трутовик, растущий на берёзе. Несъедобен. Поры пурпурные.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/2012-01-27_Trichaptum_biforme_%28Fr.%29_Ryvarden_197033.jpg/330px-2012-01-27_Trichaptum_biforme_%28Fr.%29_Ryvarden_197033.jpg",
+    "edible": "Несъедобный",
+    "habitat": "На берёзе",
+    "wiki": "https://ru.wikipedia.org/wiki/Trichaptum_biforme"
+  },
+  {
+    "russian_name": "Рядовка жёлто-красная",
+    "latin_name": "Tricholomopsis rutilans",
+    "summary": "Рядовка жёлто-красная (Tricholomopsis rutilans) — съедобный гриб, растущий на гниющей древесине хвойных пород. Шляпка красно-жёлтая, с мелкими чешуйками.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Trichol_rutilans02_Alberto_V%C3%A1zquez.JPG/330px-Trichol_rutilans02_Alberto_V%C3%A1zquez.JPG",
+    "edible": "Съедобный",
+    "habitat": "Хвойные леса, пни",
+    "wiki": "https://ru.wikipedia.org/wiki/Tricholomopsis_rutilans"
+  },
+  {
+    "russian_name": "Урнула бокальчатая",
+    "latin_name": "Urnula craterium",
+    "summary": "Урнула бокальчатая (Urnula craterium) — гриб, растущий на почве. Несъедобен. Плодовые тела бокальчатые, тёмные.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Urnula_craterium_mature.jpg/330px-Urnula_craterium_mature.jpg",
+    "edible": "Несъедобный",
+    "habitat": "Почва",
+    "wiki": "https://ru.wikipedia.org/wiki/Urnula_craterium"
+  },
+  {
+    "russian_name": "Шапочка сморчковая",
+    "latin_name": "Verpa bohemica",
+    "summary": "Шапочка сморчковая (Verpa bohemica) — условно-съедобный гриб, требующий отваривания. Сходен со строчками, но менее ядовит. Растёт в лиственных лесах.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Kurrel.JPG/330px-Kurrel.JPG",
+    "edible": "Несъедобный",
+    "habitat": "Лиственные леса",
+    "wiki": "https://ru.wikipedia.org/wiki/Verpa_bohemica"
+  },
+  {
+    "russian_name": "Пудровое солнце",
+    "latin_name": "Vulpicida pinastri",
+    "summary": "Vulpicida pinastri — лишайник, растущий на коре деревьев. Токсичность не изучена.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Vulpicida_pinastri_T91_%283%29.jpg/250px-Vulpicida_pinastri_T91_%283%29.jpg",
+    "edible": "Неизвестно",
+    "habitat": "На хвойных и берёзе",
+    "wiki": "https://en.wikipedia.org/wiki/Vulpicida_pinastri"
+  },
+  {
+    "russian_name": "Ксантория настенная",
+    "latin_name": "Xanthoria parietina",
+    "summary": "Ксантория настенная (Xanthoria parietina) — лишайник, растущий на коре и камнях. Токсичность не изучена.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Xanthoria-parietina-gelbflechte.jpg/330px-Xanthoria-parietina-gelbflechte.jpg",
+    "edible": "Неизвестно",
+    "habitat": "Кора, стены",
+    "wiki": "https://ru.wikipedia.org/wiki/Xanthoria_parietina"
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "latin_name": "Amanita citrina",
+    "russian_name": "Мухомор поганковидный",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Amanita_sp._2010-10-31.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Amanita_citrina"
+  },
+  {
+    "latin_name": "Amanita muscaria",
+    "russian_name": "Мухомор красный",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Amanita_muscaria_3_vliegenzwammen_op_rij.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Amanita_muscaria"
+  },
+  {
+    "latin_name": "Amanita pantherina",
+    "russian_name": "Мухомор пантерный",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Amanita_pantherina_2013_G1.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Amanita_pantherina"
+  },
+  {
+    "latin_name": "Amanita rubescens",
+    "russian_name": "Мухомор серо-розовый",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Amanita_rubescens.JPG/250px-Amanita_rubescens.JPG",
+    "wiki": "https://ru.wikipedia.org/wiki/Amanita_rubescens"
+  },
+  {
+    "latin_name": "Apioperdon pyriforme",
+    "russian_name": "Дождевик грушевидный",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Lycoperdon_pyriforme_Sasata_scale.jpg/250px-Lycoperdon_pyriforme_Sasata_scale.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Apioperdon_pyriforme"
+  },
+  {
+    "latin_name": "Armillaria borealis",
+    "russian_name": "Опёнок северный",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/P%C3%B5hja-k%C3%BClmaseen.JPG",
+    "wiki": "https://ru.wikipedia.org/wiki/Armillaria_borealis"
+  },
+  {
+    "latin_name": "Artomyces pyxidatus",
+    "russian_name": "Клавикорона крыночковидная",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Artomyces_pyxidatus.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Artomyces_pyxidatus"
+  },
+  {
+    "latin_name": "Bjerkandera adusta",
+    "russian_name": "Бьеркандера опалённая",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Bjerkandera.adusta.-.lindsey.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Bjerkandera_adusta"
+  },
+  {
+    "latin_name": "Boletus edulis",
+    "russian_name": "Белый гриб",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Boletus_edulis_IT.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Boletus_edulis"
+  },
+  {
+    "latin_name": "Boletus reticulatus",
+    "russian_name": "Боровик сетчатый",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Boletus.JPG",
+    "wiki": "https://ru.wikipedia.org/wiki/Boletus_reticulatus"
+  },
+  {
+    "latin_name": "Calocera viscosa",
+    "russian_name": "Калоцера клейкая",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/2025-11-04_D500-1620_Achim-Lammerts_Calocera-viscosa.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Calocera_viscosa"
+  },
+  {
+    "latin_name": "Calycina citrina",
+    "russian_name": "Биспорелла цитрина",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Bisporella_citrina_1.jpg",
+    "wiki": "https://en.wikipedia.org/wiki/Calycina_citrina"
+  },
+  {
+    "latin_name": "Cantharellus cibarius",
+    "russian_name": "Лисичка обыкновенная",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Chanterelle_Cantharellus_cibarius.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Cantharellus_cibarius"
+  },
+  {
+    "latin_name": "Cerioporus squamosus",
+    "russian_name": "Трутовик чешуйчатый",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Polyporus_squamosus_Molter.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Cerioporus_squamosus"
+  },
+  {
+    "latin_name": "Cetraria islandica",
+    "russian_name": "Цетрария исландская",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Cetraria_islandica.jpg/330px-Cetraria_islandica.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Cetraria_islandica"
+  },
+  {
+    "latin_name": "Chlorociboria aeruginascens",
+    "russian_name": "Хлороцибория сине-зеленоватая",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Chlorociboria_aeruginascens-336907.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Chlorociboria_aeruginascens"
+  },
+  {
+    "latin_name": "Chondrostereum purpureum",
+    "russian_name": "Хондростереум пурпурный",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Chondrostereum_purpureum_051120A.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Chondrostereum_purpureum"
+  },
+  {
+    "latin_name": "Cladonia fimbriata",
+    "russian_name": "Cladonia fimbriata",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Cladonia_fimbrata_%286%29.jpg",
+    "wiki": "https://en.wikipedia.org/wiki/Cladonia_fimbriata"
+  },
+  {
+    "latin_name": "Cladonia rangiferina",
+    "russian_name": "Кладония оленья",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Cladonia_rangiferina_205412.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Cladonia_rangiferina"
+  },
+  {
+    "latin_name": "Cladonia stellaris",
+    "russian_name": "Кладония звездчатая",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Cladonia_stellaris_habito.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Cladonia_stellaris"
+  },
+  {
+    "latin_name": "Clitocybe nebularis",
+    "russian_name": "Говорушка дымчатая",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Nevelzwam_%28nebularis%29_tussen_afgevallen_beukenblad_%28d.j.b.%29_01.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Clitocybe_nebularis"
+  },
+  {
+    "latin_name": "Coltricia perennis",
+    "russian_name": "Сухлянка двухлетняя",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Coltricia_perennis_T65.jpg/330px-Coltricia_perennis_T65.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Coltricia_perennis"
+  },
+  {
+    "latin_name": "Coprinellus disseminatus",
+    "russian_name": "Навозник рассеянный",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Coprinellus_disseminatus_group.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Coprinellus_disseminatus"
+  },
+  {
+    "latin_name": "Coprinellus micaceus",
+    "russian_name": "Навозник мерцающий",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Coprinellus_micaceus_Glimmer-Tintling.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Coprinellus_micaceus"
+  },
+  {
+    "latin_name": "Coprinopsis atramentaria",
+    "russian_name": "Навозник серый",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Coprinus_atramentarius3.jpg/330px-Coprinus_atramentarius3.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Coprinopsis_atramentaria"
+  },
+  {
+    "latin_name": "Coprinus comatus",
+    "russian_name": "Навозник белый",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Coprinus_comatus_LC0117.jpg/330px-Coprinus_comatus_LC0117.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Coprinus_comatus"
+  },
+  {
+    "latin_name": "Crucibulum laeve",
+    "russian_name": "Crucibulum laeve",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Crucibulum-laeve-DSCF0307.JPG/250px-Crucibulum-laeve-DSCF0307.JPG",
+    "wiki": "https://en.wikipedia.org/wiki/Crucibulum_laeve"
+  },
+  {
+    "latin_name": "Daedaleopsis confragosa",
+    "russian_name": "Дедалеопсис шершавый",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Daedaleopsis_confragosa_-_Lindsey.jpg/330px-Daedaleopsis_confragosa_-_Lindsey.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Daedaleopsis_confragosa"
+  },
+  {
+    "latin_name": "Daedaleopsis tricolor",
+    "russian_name": "Дедалеопсис трёхцветный",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Daedaleopsis_tricolor_2025_G3.jpg/330px-Daedaleopsis_tricolor_2025_G3.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Daedaleopsis_tricolor"
+  },
+  {
+    "latin_name": "Evernia mesomorpha",
+    "russian_name": "Эверния мезоморфная",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Evernia_mesomorpha_-_National_Museum_of_Nature_and_Science%2C_Tokyo_-_DSC07582.JPG/250px-Evernia_mesomorpha_-_National_Museum_of_Nature_and_Science%2C_Tokyo_-_DSC07582.JPG",
+    "wiki": "https://ru.wikipedia.org/wiki/Evernia_mesomorpha"
+  },
+  {
+    "latin_name": "Evernia prunastri",
+    "russian_name": "Эверния сливовая",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Lichen_foliac%C3%A92..JPG/330px-Lichen_foliac%C3%A92..JPG",
+    "wiki": "https://ru.wikipedia.org/wiki/Evernia_prunastri"
+  },
+  {
+    "latin_name": "Flammulina velutipes",
+    "russian_name": "Опёнок зимний",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Flammulina_velutipes_on_a_tree.jpg/330px-Flammulina_velutipes_on_a_tree.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Flammulina_velutipes"
+  },
+  {
+    "latin_name": "Fomes fomentarius",
+    "russian_name": "Трутовик настоящий",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Fomes_fomentarius_2009_G2.jpg/330px-Fomes_fomentarius_2009_G2.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Fomes_fomentarius"
+  },
+  {
+    "latin_name": "Fomitopsis betulina",
+    "russian_name": "Трутовик берёзовый",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Piptoporus_betulinus.jpg/330px-Piptoporus_betulinus.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Fomitopsis_betulina"
+  },
+  {
+    "latin_name": "Fomitopsis pinicola",
+    "russian_name": "Трутовик окаймлённый",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Fomitopsis_pinicola_109142.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Fomitopsis_pinicola"
+  },
+  {
+    "latin_name": "Ganoderma applanatum",
+    "russian_name": "Трутовик плоский",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Ganoderma_applanatum_2010_G1.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Ganoderma_applanatum"
+  },
+  {
+    "latin_name": "Graphis scripta",
+    "russian_name": "Graphis scripta",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Graphis_scripta_%28EU%29.jpg",
+    "wiki": "https://en.wikipedia.org/wiki/Graphis_scripta"
+  },
+  {
+    "latin_name": "Gyromitra esculenta",
+    "russian_name": "Строчок обыкновенный",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Fr%C3%BChjahrslorchel.JPG",
+    "wiki": "https://ru.wikipedia.org/wiki/Gyromitra_esculenta"
+  },
+  {
+    "latin_name": "Gyromitra gigas",
+    "russian_name": "Строчок гигантский",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Gyromitra_gigas_85397.jpg/250px-Gyromitra_gigas_85397.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Gyromitra_gigas"
+  },
+  {
+    "latin_name": "Gyromitra infula",
+    "russian_name": "Строчок осенний",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Gyromitra_infula_Sasata.jpg/250px-Gyromitra_infula_Sasata.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Gyromitra_infula"
+  },
+  {
+    "latin_name": "Hericium coralloides",
+    "russian_name": "Ежовик коралловидный",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/2009-09-25_Hericium_coralloides_%28Scop.%29_Pers_58068_crop.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Hericium_coralloides"
+  },
+  {
+    "latin_name": "Hygrophoropsis aurantiaca",
+    "russian_name": "Ложная лисичка",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Hygrophoropsis_aurantiaca_241718.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Hygrophoropsis_aurantiaca"
+  },
+  {
+    "latin_name": "Hypholoma fasciculare",
+    "russian_name": "Ложноопёнок серно-жёлтый",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Hypholoma_fasciculare_Queteraro.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Hypholoma_fasciculare"
+  },
+  {
+    "latin_name": "Hypholoma lateritium",
+    "russian_name": "Ложноопёнок кирпично-красный",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/HypholomaSublateritium.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Hypholoma_lateritium"
+  },
+  {
+    "latin_name": "Hypogymnia physodes",
+    "russian_name": "Hypogymnia physodes",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Hypogymnia_physodes.jpeg/250px-Hypogymnia_physodes.jpeg",
+    "wiki": "https://en.wikipedia.org/wiki/Hypogymnia_physodes"
+  },
+  {
+    "latin_name": "Imleria badia",
+    "russian_name": "Польский гриб",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Imleria_badia_-_Maronenr%C3%B6hrling_cropped.jpg/330px-Imleria_badia_-_Maronenr%C3%B6hrling_cropped.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Imleria_badia"
+  },
+  {
+    "latin_name": "Inonotus obliquus",
+    "russian_name": "Чага (гриб)",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Inonotus_obliquus.jpg/330px-Inonotus_obliquus.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Inonotus_obliquus"
+  },
+  {
+    "latin_name": "Kuehneromyces mutabilis",
+    "russian_name": "Опёнок летний",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Kuehneromyces_mutabilis_-_Pholiote_changeante.JPG/330px-Kuehneromyces_mutabilis_-_Pholiote_changeante.JPG",
+    "wiki": "https://ru.wikipedia.org/wiki/Kuehneromyces_mutabilis"
+  },
+  {
+    "latin_name": "Lactarius deliciosus",
+    "russian_name": "Рыжик настоящий",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/2009-09-28_Lactarius_deliciosus_cropped.jpg/250px-2009-09-28_Lactarius_deliciosus_cropped.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Lactarius_deliciosus"
+  },
+  {
+    "latin_name": "Lactarius torminosus",
+    "russian_name": "Волнушка розовая",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Lactarius_torminosus_041031w.jpg/330px-Lactarius_torminosus_041031w.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Lactarius_torminosus"
+  },
+  {
+    "latin_name": "Lactarius turpis",
+    "russian_name": "Груздь чёрный",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/2011-09-17_Lactarius_turpis_%28Weinm.%29_Fr_169821_cropped.jpg/330px-2011-09-17_Lactarius_turpis_%28Weinm.%29_Fr_169821_cropped.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Lactarius_turpis"
+  },
+  {
+    "latin_name": "Laetiporus sulphureus",
+    "russian_name": "Трутовик серно-жёлтый",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hortus_Haren_18-05-2019._%28actm.%29_03.jpg/330px-Hortus_Haren_18-05-2019._%28actm.%29_03.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Laetiporus_sulphureus"
+  },
+  {
+    "latin_name": "Leccinum albostipitatum",
+    "russian_name": "Leccinum albostipitatum",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/2006_Leccinum_albostipitatum_crop.jpg/250px-2006_Leccinum_albostipitatum_crop.jpg",
+    "wiki": "https://en.wikipedia.org/wiki/Leccinum_albostipitatum"
+  },
+  {
+    "latin_name": "Leccinum aurantiacum",
+    "russian_name": "Подосиновик красный",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Leccinum_aurantiacum.jpg/330px-Leccinum_aurantiacum.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Leccinum_aurantiacum"
+  },
+  {
+    "latin_name": "Leccinum scabrum",
+    "russian_name": "Подберёзовик обыкновенный",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/2007-10-13_Leccinum_scabrum_%28Bull.%29_Gray_12300_crop.jpg/330px-2007-10-13_Leccinum_scabrum_%28Bull.%29_Gray_12300_crop.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Leccinum_scabrum"
+  },
+  {
+    "latin_name": "Leccinum versipelle",
+    "russian_name": "Подосиновик жёлто-бурый",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Boletus_versipellis.jpg/330px-Boletus_versipellis.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Leccinum_versipelle"
+  },
+  {
+    "latin_name": "Lepista nuda",
+    "russian_name": "Рядовка фиолетовая",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Lepista_nuda.jpg/330px-Lepista_nuda.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Lepista_nuda"
+  },
+  {
+    "latin_name": "Lobaria pulmonaria",
+    "russian_name": "Лобария лёгочная",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Lobaria_pulmonaria_010108c.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Lobaria_pulmonaria"
+  },
+  {
+    "latin_name": "Lycoperdon perlatum",
+    "russian_name": "Дождевик шиповатый",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Single_lycoperdon_perlatum.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Lycoperdon_perlatum"
+  },
+  {
+    "latin_name": "Macrolepiota procera",
+    "russian_name": "Гриб-зонтик пёстрый",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Parasol-Macrolepiota-procera.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Macrolepiota_procera"
+  },
+  {
+    "latin_name": "Merulius tremellosus",
+    "russian_name": "Merulius tremellosus",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Merulius_tremellosus_%288241223536%29.jpg/250px-Merulius_tremellosus_%288241223536%29.jpg",
+    "wiki": "https://en.wikipedia.org/wiki/Merulius_tremellosus"
+  },
+  {
+    "latin_name": "Mutinus ravenelii",
+    "russian_name": "Мутинус Равенеля",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Mutinus_ravenelii.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Mutinus_ravenelii"
+  },
+  {
+    "latin_name": "Nectria cinnabarina",
+    "russian_name": "Нектрия киноварно-красная",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Nectria_cinnabarina.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Nectria_cinnabarina"
+  },
+  {
+    "latin_name": "Panellus stipticus",
+    "russian_name": "Панеллюс вяжущий",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Panellus_stipticus_%2837162668243%29.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Panellus_stipticus"
+  },
+  {
+    "latin_name": "Parmelia sulcata",
+    "russian_name": "Пармелия бороздчатая",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Parmelia_sulcata_-_Lindsey.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Parmelia_sulcata"
+  },
+  {
+    "latin_name": "Paxillus involutus",
+    "russian_name": "Свинушка тонкая",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Navadne_podvihanke_%28Paxillus_involutus%29.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Paxillus_involutus"
+  },
+  {
+    "latin_name": "Peltigera aphthosa",
+    "russian_name": "Пельтигера пупырчатая",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Gr%C3%B8nnever.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Peltigera_aphthosa"
+  },
+  {
+    "latin_name": "Peltigera praetextata",
+    "russian_name": "Peltigera praetextata",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Peltigera_praetextata_P34_%2813%29.JPG/250px-Peltigera_praetextata_P34_%2813%29.JPG",
+    "wiki": "https://en.wikipedia.org/wiki/Peltigera_praetextata"
+  },
+  {
+    "latin_name": "Phaeophyscia orbicularis",
+    "russian_name": "Феофисция округлая",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Phaeophyscia_orbicularis_IMG_2384.JPG/330px-Phaeophyscia_orbicularis_IMG_2384.JPG",
+    "wiki": "https://ru.wikipedia.org/wiki/Phaeophyscia_orbicularis"
+  },
+  {
+    "latin_name": "Phallus impudicus",
+    "russian_name": "Весёлка обыкновенная",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/2010-09-26_Phallus_impudicus_crop.jpg/330px-2010-09-26_Phallus_impudicus_crop.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Phallus_impudicus"
+  },
+  {
+    "latin_name": "Phellinus igniarius",
+    "russian_name": "Трутовик ложный",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Phellinus_igniarius_Oak_2009_G1.jpg/330px-Phellinus_igniarius_Oak_2009_G1.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Phellinus_igniarius"
+  },
+  {
+    "latin_name": "Phellinus tremulae",
+    "russian_name": "Phellinus tremulae",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/2007-03-04_Phellinus_tremulae_1.jpg/250px-2007-03-04_Phellinus_tremulae_1.jpg",
+    "wiki": "https://en.wikipedia.org/wiki/Phellinus_tremulae"
+  },
+  {
+    "latin_name": "Phlebia radiata",
+    "russian_name": "Phlebia radiata",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Phlebia_radiata_fungus.jpg/250px-Phlebia_radiata_fungus.jpg",
+    "wiki": "https://en.wikipedia.org/wiki/Phlebia_radiata"
+  },
+  {
+    "latin_name": "Pholiota aurivella",
+    "russian_name": "Pholiota aurivella",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Pholiota_aurivella_2018_G1.jpg/250px-Pholiota_aurivella_2018_G1.jpg",
+    "wiki": "https://en.wikipedia.org/wiki/Pholiota_aurivella"
+  },
+  {
+    "latin_name": "Pholiota squarrosa",
+    "russian_name": "Чешуйчатка обыкновенная",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Pholiota_squarrosa1.JPG/330px-Pholiota_squarrosa1.JPG",
+    "wiki": "https://ru.wikipedia.org/wiki/Pholiota_squarrosa"
+  },
+  {
+    "latin_name": "Physcia adscendens",
+    "russian_name": "Фисция восходящая",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Physcia_adscendens_102628057.jpg/330px-Physcia_adscendens_102628057.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Physcia_adscendens"
+  },
+  {
+    "latin_name": "Platismatia glauca",
+    "russian_name": "Platismatia glauca",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Platismatia_glauca_101581144.jpg/250px-Platismatia_glauca_101581144.jpg",
+    "wiki": "https://en.wikipedia.org/wiki/Platismatia_glauca"
+  },
+  {
+    "latin_name": "Pleurotus ostreatus",
+    "russian_name": "Вёшенка обыкновенная",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Pleurotus_ostreatus_JPG7.jpg/330px-Pleurotus_ostreatus_JPG7.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Pleurotus_ostreatus"
+  },
+  {
+    "latin_name": "Pleurotus pulmonarius",
+    "russian_name": "Вёшенка лёгочная",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Pleurotus_pulmonarius.jpg/330px-Pleurotus_pulmonarius.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Pleurotus_pulmonarius"
+  },
+  {
+    "latin_name": "Pseudevernia furfuracea",
+    "russian_name": "Псевдеверния зернистая",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Pseudeverniafurfuracea.jpg/330px-Pseudeverniafurfuracea.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Pseudevernia_furfuracea"
+  },
+  {
+    "latin_name": "Rhytisma acerinum",
+    "russian_name": "Ритисма кленовая",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Tar_spot_fungus_%2876170%29.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Rhytisma_acerinum"
+  },
+  {
+    "latin_name": "Sarcomyxa serotina",
+    "russian_name": "Вёшенка осенняя",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/2012-10-16_Sarcomyxa_serotina_%28Pers.%29_P._Karst_272414.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Sarcomyxa_serotina"
+  },
+  {
+    "latin_name": "Sarcoscypha austriaca",
+    "russian_name": "Саркосцифа австрийская",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Sarcoscypha_austriaca_81949.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Sarcoscypha_austriaca"
+  },
+  {
+    "latin_name": "Sarcosoma globosum",
+    "russian_name": "Саркосома шаровидная",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Bombmurkla.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Sarcosoma_globosum"
+  },
+  {
+    "latin_name": "Schizophyllum commune",
+    "russian_name": "Щелелистник обыкновенный",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Schizophyllum_commune_%28Split_gill%29_%2833389628036%29.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Schizophyllum_commune"
+  },
+  {
+    "latin_name": "Stereum hirsutum",
+    "russian_name": "Stereum hirsutum",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Striegeliger_Schichtpilz-Stereum_hirsutum-20191216-RM-150832.jpg",
+    "wiki": "https://en.wikipedia.org/wiki/Stereum_hirsutum"
+  },
+  {
+    "latin_name": "Stropharia aeruginosa",
+    "russian_name": "Строфария сине-зелёная",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Stropharia.aeruginosa.-.lindsey.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Stropharia_aeruginosa"
+  },
+  {
+    "latin_name": "Suillus granulatus",
+    "russian_name": "Маслёнок зернистый",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/K%C3%B6rnchen-R%C3%B6hrling_Suillus_granulatus_1.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Suillus_granulatus"
+  },
+  {
+    "latin_name": "Suillus grevillei",
+    "russian_name": "Маслёнок лиственничный",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Suill.grev.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Suillus_grevillei"
+  },
+  {
+    "latin_name": "Suillus luteus",
+    "russian_name": "Маслёнок обыкновенный",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Suillus_luteus_475376.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Suillus_luteus"
+  },
+  {
+    "latin_name": "Trametes hirsuta",
+    "russian_name": "Траметес жёстковолосистый",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Trametes_hirsuta_-_Baumpilz_080210_1.jpg/330px-Trametes_hirsuta_-_Baumpilz_080210_1.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Trametes_hirsuta"
+  },
+  {
+    "latin_name": "Trametes ochracea",
+    "russian_name": "Trametes ochracea",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Trametes_ochracea_a3_%288%29.jpg/250px-Trametes_ochracea_a3_%288%29.jpg",
+    "wiki": "https://en.wikipedia.org/wiki/Trametes_ochracea"
+  },
+  {
+    "latin_name": "Trametes versicolor",
+    "russian_name": "Траметес разноцветный",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Stumpfungus.jpg/330px-Stumpfungus.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Trametes_versicolor"
+  },
+  {
+    "latin_name": "Tremella mesenterica",
+    "russian_name": "Дрожалка оранжевая",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Tremella_mesenterica_JPL2_cropped.jpg/330px-Tremella_mesenterica_JPL2_cropped.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Tremella_mesenterica"
+  },
+  {
+    "latin_name": "Trichaptum biforme",
+    "russian_name": "Трихаптум двоякий",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/2012-01-27_Trichaptum_biforme_%28Fr.%29_Ryvarden_197033.jpg/330px-2012-01-27_Trichaptum_biforme_%28Fr.%29_Ryvarden_197033.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Trichaptum_biforme"
+  },
+  {
+    "latin_name": "Tricholomopsis rutilans",
+    "russian_name": "Рядовка жёлто-красная",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Trichol_rutilans02_Alberto_V%C3%A1zquez.JPG/330px-Trichol_rutilans02_Alberto_V%C3%A1zquez.JPG",
+    "wiki": "https://ru.wikipedia.org/wiki/Tricholomopsis_rutilans"
+  },
+  {
+    "latin_name": "Urnula craterium",
+    "russian_name": "Урнула бокальчатая",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Urnula_craterium_mature.jpg/330px-Urnula_craterium_mature.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Urnula_craterium"
+  },
+  {
+    "latin_name": "Verpa bohemica",
+    "russian_name": "Шапочка сморчковая",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Kurrel.JPG/330px-Kurrel.JPG",
+    "wiki": "https://ru.wikipedia.org/wiki/Verpa_bohemica"
+  },
+  {
+    "latin_name": "Vulpicida pinastri",
+    "russian_name": "Пудровое солнце",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Vulpicida_pinastri_T91_%283%29.jpg/250px-Vulpicida_pinastri_T91_%283%29.jpg",
+    "wiki": "https://en.wikipedia.org/wiki/Vulpicida_pinastri"
+  },
+  {
+    "latin_name": "Xanthoria parietina",
+    "russian_name": "Ксантория настенная",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Xanthoria-parietina-gelbflechte.jpg/330px-Xanthoria-parietina-gelbflechte.jpg",
+    "wiki": "https://ru.wikipedia.org/wiki/Xanthoria_parietina"
+  }
+]
