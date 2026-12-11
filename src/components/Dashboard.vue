@@ -5,18 +5,26 @@ import { knowledgeThumbnail } from '../lib/knowledgeImages.js'
 const props = defineProps({ prediction: Object, showNew: { type: Boolean, default: true } })
 defineEmits(['new-analysis', 'show-knowledge'])
 const activeStage = ref('annotated')
+const focusedId = ref(null)
 const stageInfo = {
   annotated: ['Объекты', 'Номера рамок соответствуют карточкам справа. Показаны автоматические находки детектора.'],
   original: ['Оригинал', 'Исходная фотография с учётом её поворота.'],
-  edges: ['Границы', 'Гауссово сглаживание и Кэнни показывают перепады яркости. Это учебная визуализация, она не является маской гриба.'],
+  edges: ['Границы', 'Общие границы фотографии. Для сравнения видов отдельная маска контуров вычисляется внутри каждого найденного фрагмента.'],
 }
 const probabilities = [['edible', 'Съедобный'], ['inedible', 'Несъедобный'], ['poisonous', 'Ядовитый']]
 function imageError(event) {
   if (!event.target.src.endsWith('/mushroom-placeholder.svg')) event.target.src = '/mushroom-placeholder.svg'
 }
 const stages = computed(() => Object.keys(stageInfo).filter(key => props.prediction?.stages?.[key]))
-const stageImage = computed(() => props.prediction?.stages?.[activeStage.value] || props.prediction?.preview)
-watch(() => props.prediction, value => { activeStage.value = value?.stages?.annotated ? 'annotated' : 'original' }, { immediate: true })
+const canFocus = computed(() => props.prediction?.mode === 'objects' && props.prediction?.image_size?.length === 2)
+const focusedObject = computed(() => canFocus.value ? props.prediction?.objects?.find(object => object.id === focusedId.value) : null)
+const stageImage = computed(() => activeStage.value === 'annotated' && focusedObject.value
+  ? props.prediction.stages?.original || props.prediction.preview
+  : props.prediction?.stages?.[activeStage.value] || props.prediction?.preview)
+watch(() => props.prediction, value => {
+  focusedId.value = null
+  activeStage.value = value?.stages?.annotated ? 'annotated' : 'original'
+}, { immediate: true })
 </script>
 
 <template>
@@ -33,14 +41,25 @@ watch(() => props.prediction, value => { activeStage.value = value?.stages?.anno
           <div v-if="stages.length > 1" class="stage-tabs" aria-label="Этап обработки">
             <button v-for="stage in stages" :key="stage" :aria-pressed="activeStage === stage" :class="{ active: activeStage === stage }" @click="activeStage = stage">{{ stageInfo[stage][0] }}</button>
           </div>
-          <img :src="stageImage" :alt="stageInfo[activeStage][0] + ': фотография анализа'" class="scene-image" />
+          <label v-if="canFocus && prediction.objects.length" class="object-focus">Показать рамки
+            <select v-model="focusedId" @change="activeStage = 'annotated'">
+              <option :value="null">Все объекты</option>
+              <option v-for="object in prediction.objects" :key="object.id" :value="object.id">Объект {{ object.id }} — {{ object.species_guess?.russian_name || object.result }}</option>
+            </select>
+          </label>
+          <div class="scene-frame">
+            <img :src="stageImage" :alt="activeStage === 'annotated' && focusedObject ? 'Рамка объекта ' + focusedObject.id : stageInfo[activeStage][0] + ': фотография анализа'" class="scene-image" />
+            <svg v-if="activeStage === 'annotated' && focusedObject" class="focused-frame" :viewBox="'0 0 ' + prediction.image_size.join(' ')" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+              <rect :x="focusedObject.bbox[0]" :y="focusedObject.bbox[1]" :width="focusedObject.bbox[2] - 1" :height="focusedObject.bbox[3] - 1" fill="none" stroke="#ffd740" stroke-width="3" vector-effect="non-scaling-stroke" />
+            </svg>
+          </div>
           <p v-if="stages.length > 1" class="stage-caption">{{ stageInfo[activeStage][1] }}</p>
           <p v-else-if="prediction.mode === 'objects'" class="stage-caption">В истории сохранены рамки и результаты объектов. Карта границ доступна сразу после анализа.</p>
         </div>
         <details v-if="prediction.mode === 'objects'" class="method-note">
           <summary>Как получен результат</summary>
-          <p>Grounding DINO ищет объекты по запросу «mushroom» на обычной фотографии. Слабые и дублирующие рамки отбрасываются. Затем выбранная MobileNetV2 или DenseNet121 оценивает съедобность найденных фрагментов. Переключатель этих моделей не меняет детектор.</p>
-          <p>CLIP помогает отсеять посторонние объекты. DINOv2 сравнивает детали найденного гриба с эталонными фотографиями разных ракурсов для видов из базы знаний. Ближайшее совпадение показано как предположение вида. Карта границ Кэнни — отдельная учебная визуализация.</p>
+          <p>Grounding DINO получает фотографию с сохранением пропорций. Для групп и слабых результатов проверяются четыре перекрывающихся участка с запросом «a single mushroom». Слабая находка на целом фото принимается только при совпадении с другим проходом; для новых находок на увеличенных участках порог строже. Затем CLIP проверяет содержимое, удаляются общие рамки над несколькими находками, а выбранная MobileNetV2 или DenseNet121 оценивает съедобность фрагментов.</p>
+          <p>CLIP помогает отсеять посторонние объекты. DINOv2 выбирает основную гипотезу по общим признакам. GrabCut отделяет предполагаемый объект от фона, а сглаживание и Кэнни проверяют его границы. Маска используется для уточнения альтернатив, только если она достаточно цельная и устойчивая. При отказе маски сравнение выполняется по общим признакам. Та же проверка применяется к эталонам.</p>
         </details>
       </div>
       <div class="object-results">
@@ -54,6 +73,12 @@ watch(() => props.prediction, value => { activeStage.value = value?.stages?.anno
             <p class="edibility-label">Оценка съедобности: {{ object.result.toLowerCase() }}</p>
           </div></div>
           <p v-if="object.species_guess" class="species-note">Предположение по сходству с эталонами. Вид может отличаться.</p>
+          <details v-if="object.comparison_mask" class="method-note">
+            <summary>Маска для сравнения с эталонами</summary>
+            <img :src="object.comparison_mask" width="160" height="160" alt="Принятая маска объекта: белые участки имеют больший вес в признаках DINOv2" />
+            <p>Белая область получает больший вес при уточнении похожих видов. Маска прошла проверку границ и устойчивости, но может быть неточной.</p>
+          </details>
+          <p v-else-if="object.mask_applied === false" class="species-note">Надёжно отделить объект от фона не удалось. Маска не используется; сравнение выполняется по общим признакам DINOv2.</p>
           <div v-for="[key, label] in probabilities" :key="key" class="probability-row">
             <div><span>{{ label }}</span><strong>{{ object.probabilities[key].toFixed(2) }}%</strong></div>
             <meter min="0" max="100" :value="object.probabilities[key]" :aria-label="label">{{ object.probabilities[key] }}%</meter>
@@ -92,7 +117,11 @@ p { margin: 0; line-height: 1.6; }
 .stage-tabs { display: flex; flex-wrap: wrap; border-bottom: 1px solid var(--cv-border); margin-bottom: 16px; gap: 4px 12px; }
 .stage-tabs button { font-size: 14px; min-height: 40px; padding: 6px 0; border: 0; border-bottom: 2px solid transparent; color: var(--cv-muted); background: transparent; cursor: pointer; }
 .stage-tabs button.active { color: var(--cv-text); border-bottom-color: var(--cv-accent); }
-.scene-image { width: 100%; max-height: 480px; object-fit: contain; background: var(--cv-ground); border-radius: 8px; }
+.scene-frame { position: relative; }
+.scene-image { display: block; width: 100%; max-height: 480px; object-fit: contain; background: var(--cv-ground); border-radius: 8px; }
+.focused-frame { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.object-focus { display: block; margin: 0 0 12px; font-size: 13px; color: var(--cv-muted); }
+.object-focus select { display: block; width: 100%; max-width: 100%; margin-top: 4px; padding: 8px; border: 1px solid var(--cv-border); border-radius: 6px; background: var(--cv-ground); color: var(--cv-text); }
 .stage-caption { font-size: 14px; color: var(--cv-muted); margin-top: 12px; }
 .method-note { margin-top: 20px; font-size: 14px; }
 summary { cursor: pointer; font-size: 16px; font-weight: 600; }

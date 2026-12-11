@@ -11,7 +11,7 @@ from tensorflow import keras
 from keras.applications.densenet import preprocess_input
 
 from image_analysis import encode_image, find_objects, crop_object
-from knowledge_vision import image_features, mushroom_like, similar_images
+from knowledge_vision import image_features, mushroom_like, similar_images, edge_mask
 
 app = FastAPI()
 logger = logging.getLogger('uvicorn.error')
@@ -86,11 +86,13 @@ def analyze(image, model_name, mode):
 
     crops = [crop_object(image, box) for box in boxes]
     try:
+        masks = [edge_mask(crop) for crop in crops]
         if mode == 'single':
             features = image_features(crops)
-        matches = similar_images(crops) if crops else []
+        matches = similar_images(crops, masks=masks) if crops else []
         if mode == 'single' and not mushroom_like(features)[0]:
             matches = [[]]
+            masks = [None]
             warnings.append('Проверка содержимого не подтвердила гриб. Классификатор целого фото всё равно выбирает одну из трёх категорий.')
     except (RuntimeError, FileNotFoundError) as exc:
         logger.exception('Модель сравнения изображений недоступна')
@@ -109,6 +111,8 @@ def analyze(image, model_name, mode):
                 'id': index,
                 'bbox': list(box),
                 'preview': encode_image(crop, max_size=320),
+                'comparison_mask': encode_image(Image.fromarray(masks[index - 1]), mask=True) if masks[index - 1] is not None else None,
+                'mask_applied': masks[index - 1] is not None,
                 'result': labels[int(np.argmax(scores))],
                 'species_guess': matches[index - 1][0] if matches[index - 1] else None,
                 'similar': matches[index - 1],
@@ -124,6 +128,7 @@ def analyze(image, model_name, mode):
         'model': 'DenseNet121' if model_name == 'densenet' else 'MobileNetV2',
         'detector': 'Grounding DINO' if mode == 'objects' else None,
         'count': len(objects),
+        'image_size': list(image.size),
         'result': objects[0]['result'] if len(objects) == 1 else f'Найдено объектов: {len(objects)}',
         'probabilities': objects[0]['probabilities'] if len(objects) == 1 else None,
         'preview': stages['original'],

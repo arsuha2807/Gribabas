@@ -16,11 +16,14 @@ class ApiLogicTests(unittest.TestCase):
         for name, effect in [
             ('image_features', lambda images: np.ones((len(images), 512), np.float32)),
             ('mushroom_like', lambda features: np.ones(len(features), bool)),
-            ('similar_images', lambda features: [[] for _ in features]),
+            ('similar_images', lambda features, **kwargs: [[] for _ in features]),
         ]:
             mock = patch.object(app, name, side_effect=effect)
             mock.start()
             self.addCleanup(mock.stop)
+        mask = patch.object(app, 'edge_mask', return_value=None)
+        mask.start()
+        self.addCleanup(mask.stop)
 
     def test_batch_matches_objects_and_ids(self):
         model = Mock()
@@ -29,6 +32,7 @@ class ApiLogicTests(unittest.TestCase):
         with patch.object(app, "mobile_model", model), patch.object(app, "find_objects", return_value=found):
             data = app.analyze(scene(3), "mobilenet", "objects")
         self.assertEqual(data["count"], 3)
+        self.assertEqual(data["image_size"], [720, 480])
         self.assertEqual([o["id"] for o in data["objects"]], [1, 2, 3])
         self.assertEqual([o["result"] for o in data["objects"]], ["Съедобный", "Ядовитый", "Несъедобный"])
         self.assertIsNone(data["probabilities"])
@@ -51,6 +55,22 @@ class ApiLogicTests(unittest.TestCase):
             data = app.analyze(scene(), 'mobilenet', 'single')
         self.assertEqual(data['objects'][0]['species_guess'], entry)
         self.assertEqual(data['objects'][0]['result'], 'Ядовитый')
+        self.assertIsNone(data['objects'][0]['comparison_mask'])
+        self.assertFalse(data['objects'][0]['mask_applied'])
+
+    def test_same_accepted_mask_is_used_for_comparison_and_display(self):
+        model = Mock()
+        model.predict.return_value = np.array([[.1, .1, .8]])
+        mask = np.zeros((224, 224), np.uint8)
+        mask[30:190, 40:180] = 255
+        with patch.object(app, 'mobile_model', model), patch.object(app, 'edge_mask', return_value=mask) as segment, patch.object(
+            app, 'similar_images', return_value=[[]]
+        ) as compare:
+            data = app.analyze(scene(), 'mobilenet', 'single')
+        segment.assert_called_once()
+        self.assertIs(compare.call_args.kwargs['masks'][0], mask)
+        self.assertTrue(data['objects'][0]['mask_applied'])
+        self.assertTrue(data['objects'][0]['comparison_mask'].startswith('data:image/png;base64,'))
 
     def test_single_mode_retains_original_prediction_fields(self):
         model = Mock()
